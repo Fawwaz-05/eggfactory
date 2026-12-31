@@ -1,0 +1,19 @@
+# Roblox Studio local artifacts
+*.rbxl.lock
+*.rbxl.autosave
+autosave/
+*.rbxlx
+*.rbxm
+*.rbxmx
+
+# Rojo build output
+/build/
+sourcemap.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/

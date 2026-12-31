@@ -1,0 +1,19 @@
+{
+	"name": "EggsFactory",
+	"tree": {
+		"$className": "DataModel",
+		"ServerScriptService": {
+			"$path": "src/server"
+		},
+		"ReplicatedStorage": {
+			"Modules": {
+				"$path": "src/shared/Modules"
+			}
+		},
+		"StarterPlayer": {
+			"StarterPlayerScripts": {
+				"$path": "src/client"
+			}
+		}
+	}
+}

@@ -1,0 +1,14 @@
+* text=auto
+
+*.lua text eol=lf
+*.luau text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+
+*.rbxl binary
+*.rbxm binary
+*.rbxmx binary
+*.rbxlx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
